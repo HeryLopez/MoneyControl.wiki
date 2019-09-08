@@ -4,15 +4,14 @@
 </figure>
 
 # Money Control Privacy Policy
-Money Control does not use any personal information. This information can be compiled by Google services when it comes to advertising applications with the aim of providing a better service to users. To see in detail what information is collected and how it is used it is recommended to consult the Google Privacy Policy.
+Money Control does not use any personal information. Google services may collect personal information in applications that display advertising. This data is collected by Google in order to provide a better service to users. To see in detail what information is collected and how it is used, it is recommended to consult the Google Privacy Policy.
 
-## Permissions requested by Money Control
+## Permissions 
 ### Photos/multimedia/files
-Access rights to this information are requested by Money Control to provide Backup Management and Image Export features.
+Access rights to this information are requested to provide Backup Management and Image Export features.
 - Write and Read backup files of Backup Module.
 - Image Export of Chart Module
 
 ### Others
-There are other necessary permits for the operation of Money Control:
 - Internet access: necessary for the operation of Google services.
 - Enable notifications: necessary for the operation of notifications and alerts.
